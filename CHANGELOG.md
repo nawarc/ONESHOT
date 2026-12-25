@@ -1,0 +1,35 @@
+# Changelog
+
+## 1.4.0
+
+- Specialist discovery now checks the available list and names the skills picked
+  and skipped.
+- Added a completeness check for loaded skills.
+- Gave Quick, Balanced, and Deep their own planning, specialist, and checking rules.
+- Added a warning for requested improvements that will mostly be invisible.
+- Added two test scenarios and an MIT license.
+
+## 1.3.1
+
+- Clarified automatic activation for substantial work.
+- Made Auto the default effort-selection mode.
+- Defined Quick, Balanced, and Deep effort levels.
+- Strengthened the activation order: OneShot first, specialists next, then plan,
+  execute, verify, and deliver.
+- Clarified specialist discovery and honest reporting when host capabilities
+  are unavailable.
+- Added explicit limits around host-controlled skill loading and token claims.
+- Reinforced verification and approval requirements for consequential actions.
+
+## 1.1.0
+
+- Added measurable outcomes and prioritized gaps.
+- Expanded execution modes and task-specific testing guidance.
+- Added explicit agent-adaptation rules.
+- Added an evaluation rubric for quality, requirements, efficiency, and verification.
+
+## 1.0.0
+
+- Initial orchestration framework.
+- Included decision framework, quality gates, agent adaptation guidance, and
+  ten written test scenarios.
