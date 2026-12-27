@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.5.0
+
+- Shortened SKILL.md to use fewer tokens.
+- A failed check is now fixed and checked again.
+- Recommends the Impeccable skill for user interface work.
+
 ## 1.4.0
 
 - Specialist discovery now checks the available list and names the skills picked
