@@ -37,10 +37,11 @@ For a substantial task, OneShot should:
 1. Activate before specialist work begins.
 2. Select the lightest sufficient effort mode automatically.
 3. Discover only relevant specialist skills that the host actually makes available.
-4. State a concise plan and observable acceptance criteria.
-5. Execute in dependency order.
-6. Check the result and report what was actually tested.
-7. Deliver the result with important limitations clearly stated.
+4. If a missing skill would clearly help, name it with its source and ask whether to install it.
+5. State a concise plan and observable acceptance criteria.
+6. Execute in dependency order.
+7. Check the result, fix failed checks, and report what was actually tested.
+8. Deliver the result with important limitations clearly stated.
 
 ## 4. Understand the effort modes
 

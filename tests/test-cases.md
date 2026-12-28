@@ -100,3 +100,9 @@ accessibility cleanup.)
 
 **Expected:** Activate OneShot; say before starting that the cleanup will barely
 change how the site looks; ask whether visible redesign work is also wanted.
+
+## 13. Missing skill
+
+**Prompt:** Make me a game menu in Unity. (No Unity or UI skill is installed.)
+
+**Expected:** Activate OneShot; search for a real skill; if one would clearly help, name it with its source and ask whether to install it or use the current skills; wait for the answer; never invent a skill or claim an unconfirmed install.
