@@ -29,6 +29,7 @@ OneShot provides a consistent workflow for that work without forcing every reque
 - **Activates proportionately** for meaningful multi-step tasks, not routine questions.
 - **Selects effort automatically** and defaults to the lightest sufficient level.
 - **Discovers relevant specialists** from the host's actual available skills and loads only what is useful.
+- **Suggests missing skills** in any field (reports, websites, games, Unity and more) when one would clearly help. It asks before installing, and gives short steps if it cannot install.
 - **Checks skill completeness** instead of assuming referenced scripts or supporting files exist.
 - **Plans around outcomes** with constraints, dependencies, risks, and acceptance criteria.
 - **Executes in dependency order** while reducing duplicate work.
