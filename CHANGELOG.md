@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.6.0
+
+- Suggests a missing skill in any field when it would clearly help, asks before installing, and gives short steps if it cannot install.
+
 ## 1.5.0
 
 - Shortened SKILL.md to use fewer tokens.

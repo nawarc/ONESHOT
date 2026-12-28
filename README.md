@@ -1,6 +1,6 @@
 # OneShot — AI Task Orchestration Skill
 
-**Current skill version:** 1.5.0  
+**Current skill version:** 1.6.0  
 **Type:** Agent-agnostic orchestration skill
 
 OneShot is a lead orchestrator for substantial AI tasks. It turns a goal into a proportionate plan, coordinates relevant specialist skills when the host makes them available, carries out the work in dependency order, verifies important requirements, and delivers a usable result.
