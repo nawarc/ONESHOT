@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.7.0
+
+- Searches for a missing skill by itself on Balanced and Deep tasks, and says when none is found.
+
 ## 1.6.0
 
 - Suggests a missing skill in any field when it would clearly help, asks before installing, and gives short steps if it cannot install.

@@ -1,6 +1,6 @@
 ---
 name: oneshot
-version: 1.6.0
+version: 1.7.0
 description: >
   REQUIRED at the start of substantial multi-step work: building websites, apps,
   software projects or substantial documents; multi-file implementation;
@@ -39,8 +39,8 @@ Default is Auto: pick the lightest level that fits complexity, uncertainty, impa
 
 This covers every kind of work: reports, websites, apps, games and Unity, design, video, data, security, study and more. For user interface work, Impeccable is a good candidate.
 
-- After checking the user's skills, look for a gap: a skill they lack that would clearly improve this result. Skip Quick tasks and small gains.
-- Search before suggesting: use the app's skill search or `find-skills` if present, otherwise web search. Suggest only a real skill you found, with its source. No search or no match: carry on, and say so only if it matters.
+- On every Balanced or Deep task, before work starts and without being asked, check the user's skills, then search for a skill they lack that would clearly improve this result. Skip Quick tasks.
+- Search with the app's skill search or `find-skills` if present, otherwise web search. Suggest only a real skill you found, with its source. No match: say "no better skill found" and carry on. Cannot search: say so.
 - Ask once, short, before the main work: "[name] from [source] would make this better because [reason]. Install it, or use the skills you have?" Then wait. If they choose their own, continue and do not ask again for this task.
 - If they want it: read its files first and warn about anything risky. Install it if the app lets you. If not, give short numbered steps, one line each, without explaining them.
 - Never say it is installed unless you confirmed it.
