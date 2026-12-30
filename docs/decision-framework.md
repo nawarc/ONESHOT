@@ -52,7 +52,7 @@ Otherwise, make a reasonable assumption and disclose it where useful.
 
 ## D. Specialist selection
 
-Select specialists based on task needs, not by habit. Choose the smallest useful
+Select specialists based on task needs, not by habit. Choose every useful
 set. Do not load a specialist merely because it exists, and do not claim a
 specialist was used unless the host confirms it was invoked.
 

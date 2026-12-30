@@ -60,7 +60,7 @@ For an eligible task, OneShot follows this sequence:
 
 1. **Activate** as the lead orchestrator before specialist work begins.
 2. **Select effort** using Auto by default.
-3. **Discover specialists** and load only relevant skills that are actually available.
+3. **Discover specialists** and load every available skill that adds something.
 4. **Plan** the outcome, constraints, deliverables, dependencies, and checks.
 5. **Execute** the work in dependency order.
 6. **Verify** important requirements and report what was genuinely checked.

@@ -18,7 +18,7 @@ Use only capabilities that are actually available in the current environment.
 ## Adaptation patterns
 
 ### Host supports specialist skills
-Discover the smallest useful set, load them after OneShot activation, and assign
+Discover every skill that adds something, load them after OneShot activation, and assign
 clear bounded responsibilities. Reconcile conflicting recommendations before
 delivery.
 
