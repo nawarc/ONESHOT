@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.8.0
+
+- Uses every installed skill that adds something, together, and picks between duplicates with a reason.
+- Must ask to install a better skill the user does not have.
+
 ## 1.7.0
 
 - Searches for a missing skill by itself on Balanced and Deep tasks, and says when none is found.
