@@ -48,6 +48,8 @@ See **[docs/QUICK-START.md](docs/QUICK-START.md)** for installation notes, examp
 4. Upload the ZIP and enable OneShot.
 5. Start a new task and check that the skill is loaded.
 
+For an Agent Skills-compatible package, the skill directory must be named `oneshot` to match the `name` in `SKILL.md`. If the downloaded archive has a different outer folder name (for example, `ONESHOT-main`), place the skill files inside a folder named `oneshot` before packaging or uploading. Keep `SKILL.md` at that folder's root.
+
 Interface labels can change. Follow the current controls shown in your account. Keep `SKILL.md` at the root of the uploaded skill package.
 
 ### Use with another agent platform
