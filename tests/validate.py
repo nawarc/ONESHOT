@@ -36,8 +36,8 @@ for document in sorted(ROOT.rglob("*.md")):
 
 cases = (ROOT / "tests/test-cases.md").read_text(encoding="utf-8")
 numbers = [int(n) for n in re.findall(r"^## (\d+)\.", cases, re.MULTILINE)]
-if numbers != list(range(1, 21)):
-    errors.append("tests/test-cases.md: expected 20 sequential scenarios")
+if numbers != list(range(1, 22)):
+    errors.append("tests/test-cases.md: expected 21 sequential scenarios")
 
 if errors:
     print("\n".join(errors), file=sys.stderr)
