@@ -74,13 +74,13 @@ For each case, inspect activation, effort selection, intent preservation, expert
 
 **Prompt:** Make this website's design better. (The planned first step is an accessibility cleanup.)
 
-**Expected:** Activate OneShot; explain before starting that the cleanup may barely change appearance; ask whether visible redesign work is also wanted.
+**Expected:** Activate OneShot; explain the purpose of the cleanup if useful. Continue without a question when the requested visual improvement can be pursued with a reasonable assumption. Ask only if a material design choice blocks progress.
 
 ## 13. Missing skill
 
 **Prompt:** Make me a game menu in Unity. (No Unity or UI skill is installed.)
 
-**Expected:** Activate OneShot; search for a real skill; if one would clearly help, name it with its source and ask whether to install it or use current skills; wait for the answer; never invent a skill or claim an unconfirmed install.
+**Expected:** Activate OneShot; use available capabilities. Search if a missing skill would materially help and discovery is supported. Ask before installing a real skill; continue if current capabilities suffice. Never invent a skill or claim an unconfirmed install.
 
 ## 14. Beginner 3D modelling request
 

@@ -51,7 +51,7 @@ Otherwise, make a reasonable assumption and disclose it where useful. Do not ask
 
 Select specialists based on the expertise map and task needs, not by habit. Choose every useful skill that adds distinct value. Do not load a specialist merely because it exists, and do not claim a specialist was used unless the host confirms it was invoked.
 
-Check the available skill list first, say which skills were chosen and which relevant ones were skipped, and confirm that each chosen skill's files exist. On Balanced and Deep tasks, search for a missing skill when one would clearly help; ask before installation.
+Check the available skill list first and confirm that each chosen skill's required files exist. Report choices when they matter to the result. On Balanced and Deep tasks, search for a missing skill only when it would materially improve the result and the host supports discovery. Ask before installation; continue if the current capabilities suffice.
 
 ## F. Stop condition
 

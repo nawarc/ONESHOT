@@ -6,7 +6,7 @@ OneShot leads substantial tasks from planning through verification. Once the hos
 
 ### Claude
 
-1. Download this repository as a ZIP, or prepare a ZIP containing the skill package.
+1. Download this repository and place its files in a folder named `oneshot`. Keep `SKILL.md` and the supporting `docs/` and `tests/` folders together, then ZIP the folder if your host requires an upload.
 2. Open Claude's Skills area in Settings/Customize.
 3. Choose the available option to add or upload a skill.
 4. Upload the ZIP and enable OneShot.
@@ -39,7 +39,7 @@ For a substantial task, OneShot should:
 3. Understand the user's outcome, context, and constraints.
 4. Identify relevant domain expertise and translate it into concrete actions.
 5. Discover only specialist skills that the host actually makes available.
-6. If a missing skill would clearly help, name it with its source and ask whether to install it.
+6. Search for a missing skill only if it would materially help and discovery is available. Ask before installation; continue when the current capabilities suffice.
 7. State a concise plan and observable acceptance criteria.
 8. Execute in dependency order.
 9. Check the result against the user's intent, fix failed checks, and report what was actually tested.

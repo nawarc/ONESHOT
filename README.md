@@ -1,6 +1,7 @@
 # OneShot — AI Task Orchestration Skill
 
-**Current skill version:** 1.9.0  
+**Current skill version:** 1.10.0
+
 **Type:** Agent-agnostic orchestration skill
 
 OneShot is a lead orchestrator for substantial AI tasks. It turns a user's goal into a proportionate plan, identifies the specialist expertise and methods the task needs, coordinates available skills and tools, executes in dependency order, verifies important requirements, and delivers a usable result.
@@ -30,7 +31,7 @@ OneShot bridges that gap. It identifies relevant expertise and translates the us
 - **Translates intent into expertise** by identifying relevant domain concepts, methods, standards, and quality criteria.
 - **Keeps jargon out of the way** by applying useful terminology internally and explaining practical benefits in plain language.
 - **Discovers relevant specialists** from the host's actual available skills and uses those that add distinct value.
-- **Suggests missing skills** when one would clearly improve a Balanced or Deep task, and asks before installation.
+- **Looks for missing skills** when they would materially improve a Balanced or Deep task and discovery is available. It asks before installation and continues when current capabilities are sufficient.
 - **Plans around outcomes** with constraints, dependencies, risks, and acceptance criteria.
 - **Executes in dependency order** while reducing duplicate work.
 - **Verifies deliverables** against the user's intent and distinguishes tested results from assumptions.
@@ -42,15 +43,15 @@ See **[docs/QUICK-START.md](docs/QUICK-START.md)** for installation notes, examp
 
 ### Install in Claude
 
-1. Download this repository as a ZIP, or prepare a ZIP containing the skill package.
+1. Download this repository. Put its files in a folder named `oneshot` and ZIP that folder for upload. Keep `SKILL.md`, `docs/`, and `tests/` together.
 2. In Claude, open the Skills area in Settings/Customize.
 3. Choose the available option to add or upload a skill.
 4. Upload the ZIP and enable OneShot.
 5. Start a new task and check that the skill is loaded.
 
-For an Agent Skills-compatible package, the skill directory must be named `oneshot` to match the `name` in `SKILL.md`. If the downloaded archive has a different outer folder name (for example, `ONESHOT-main`), place the skill files inside a folder named `oneshot` before packaging or uploading. Keep `SKILL.md` at that folder's root.
+For an Agent Skills-compatible package, the skill directory must be named `oneshot` to match the `name` in `SKILL.md`. Keep `SKILL.md` at that folder's root.
 
-Interface labels can change. Follow the current controls shown in your account. Keep `SKILL.md` at the root of the uploaded skill package.
+Interface labels can change. Follow the current controls shown in your account.
 
 ### Use with another agent platform
 
@@ -141,7 +142,9 @@ If OneShot is not loaded by the host, it is not running. Use a supported routing
 
 The repository includes twenty written behavioral scenarios and a scoring rubric. They are evaluation materials—not proof that the scenarios have already been executed or that every host supports the same capabilities.
 
-Use the test cases to inspect intent preservation, expertise relevance, jargon handling, activation, specialist honesty, planning, verification, and delivery. Record the host and available capabilities when comparing results.
+Use the test cases to inspect intent preservation, expertise relevance, jargon handling, activation, specialist honesty, planning, verification, and delivery. The [evaluation protocol](docs/evaluation-protocol.md) explains how to compare runs with and without OneShot and record evidence.
+
+Run `python tests/validate.py` from the repository root to check local document links, version consistency, and scenario structure. This checks repository structure, not agent behavior.
 
 ## Repository structure
 
@@ -157,10 +160,14 @@ ONESHOT/
 │   ├── agent-adaptation.md
 │   ├── decision-framework.md
 │   ├── evaluation-rubric.md
+│   ├── evaluation-protocol.md
 │   ├── intent-to-expertise.md
 │   └── quality-gates.md
 └── tests/
-    └── test-cases.md
+    ├── compare-text.py
+    ├── results-1.10.0.md
+    ├── test-cases.md
+    └── validate.py
 ```
 
 ## Contributing

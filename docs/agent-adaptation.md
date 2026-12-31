@@ -21,7 +21,7 @@ Do not infer tool availability from general model knowledge.
 Use the model's available knowledge to identify sensible methods and translate them into instructions. Be clear when a method is conceptual advice rather than an executed operation.
 
 ### Host supports specialist skills
-Use the expertise map to discover every skill that adds distinct value. Load relevant skills after OneShot activation, assign clear responsibilities, and reconcile conflicting recommendations. Verify referenced files and scripts exist.
+Use the expertise map to select skills that add distinct value. Load relevant skills when useful, assign clear responsibilities, and reconcile conflicting recommendations. Verify required files and scripts exist.
 
 ### Host supports tools but not agents
 Use tools directly and retain orchestration responsibility. Do not describe tool calls as independent-agent delegation.

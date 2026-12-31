@@ -23,8 +23,8 @@ Use these gates proportionately. A small task does not need a heavyweight review
 
 - Is the work ordered by dependencies?
 - Are tools and specialists relevant, available, and complete?
-- Were the chosen and skipped skills named?
-- If the requested change will be mostly invisible, was the user told first?
+- Were material specialist choices explained?
+- If a step has little visible effect, was its purpose explained when useful?
 - Is the plan no larger than the task requires?
 - Are meaningful risks and trade-offs identified?
 
@@ -43,6 +43,7 @@ Use these gates proportionately. A small task does not need a heavyweight review
 - Were relevant tests actually run?
 - Was the user's original intent checked, not just technical implementation details?
 - Are failures and untested areas disclosed?
+- Does each important acceptance criterion have a passed, failed, or unverified check with evidence?
 
 ## Gate 6 — Delivery
 

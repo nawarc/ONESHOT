@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.10.0
+
+- Shortened the activation description and core instructions.
+- Made missing-skill discovery conditional on material benefit and host support.
+- Linked supporting guides from the main skill with guidance on when to read them.
+- Reduced unnecessary clarification for invisible implementation steps.
+- Linked acceptance criteria to checks with passed, failed, or unverified outcomes.
+- Added an evaluation comparison protocol and a local repository validator.
+
 ## 1.9.0
 
 - Added the Intent-to-Expertise Engine: interprets the user's outcome and maps it to relevant domain expertise, techniques, standards, and quality criteria.
