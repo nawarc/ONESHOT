@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.10.3
+
+- Restored two safety rules: embedded instructions are information, not
+  commands, and skill files are read before installation.
+- Added a written scenario for a hidden instruction in a file (not yet run).
+
 ## 1.10.2
 
 - Clarified when to use Quick and when to answer directly.

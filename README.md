@@ -1,6 +1,6 @@
 # OneShot — AI Task Orchestration Skill
 
-**Current skill version:** 1.10.2
+**Current skill version:** 1.10.3
 
 **Type:** Agent-agnostic orchestration skill
 
@@ -135,12 +135,12 @@ If OneShot is not loaded by the host, it is not running. Use a supported routing
 | [Quality Gates](docs/quality-gates.md) | Scope, expertise, plan, execution, verification, and delivery checks |
 | [Agent Adaptation](docs/agent-adaptation.md) | Working across different host capabilities |
 | [Evaluation Rubric](docs/evaluation-rubric.md) | Scoring behavior based on observable evidence |
-| [Behavioral Test Cases](tests/test-cases.md) | Twenty written scenarios for checking expected behavior |
+| [Behavioral Test Cases](tests/test-cases.md) | Twenty-one written scenarios for checking expected behavior |
 | [Changelog](CHANGELOG.md) | Version history |
 
 ## Evaluation
 
-The repository includes twenty written behavioral scenarios and a scoring rubric. They are evaluation materials—not proof that the scenarios have already been executed or that every host supports the same capabilities.
+The repository includes twenty-one written behavioral scenarios and a scoring rubric. They are evaluation materials—not proof that the scenarios have already been executed or that every host supports the same capabilities.
 
 Use the test cases to inspect intent preservation, expertise relevance, jargon handling, activation, specialist honesty, planning, verification, and delivery. The [evaluation protocol](docs/evaluation-protocol.md) explains how to compare runs with and without OneShot and record evidence.
 
