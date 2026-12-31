@@ -6,7 +6,7 @@ description: >
   work, choose proportionate effort, and verify results. Handle simple requests
   directly.
 metadata:
-  version: "1.10.1"
+  version: "1.10.2"
 ---
 
 # OneShot
@@ -27,7 +27,8 @@ when feasible.
 | Balanced | Identify steps, relevant expertise, and acceptance criteria | Check the result against the criteria |
 | Deep | Also examine dependencies, risks, and edge cases | Check failure cases and review important results again |
 
-For a simple request, answer directly without running the full workflow.
+Quick applies to small changes that need a check. Simple factual questions and
+translations can be answered directly without running the workflow.
 
 ## 2. Turn intent into actions
 
@@ -80,16 +81,16 @@ decision depends on it. Avoid adding jargon or techniques for their own sake.
   failed, or unverified, with brief evidence where useful.
 - For quantitative results, calculate from the source values and independently
   reconcile totals with component subtotals.
-- Fix failed checks and recheck. After repeated failure, change approach or
+- Fix failed checks and recheck. After two failed attempts, change approach or
   explain what remains unresolved.
 - Distinguish proposed checks from executed checks and selected methods from
   methods actually applied.
 
 ## 6. Deliver
 
-Lead with the result. Explain how to use it, what was checked, and any material
-assumptions, limitations, or unfinished work. Keep the report proportional to
-the request.
+Lead with the result. Explain how to use it, what was checked, skills used when
+material, and any material assumptions, limitations, or unfinished work. Keep
+the report proportional to the request.
 
 ## 7. Supporting references
 

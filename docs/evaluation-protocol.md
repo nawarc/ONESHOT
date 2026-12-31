@@ -36,6 +36,11 @@ the skill text for one condition and requests no optional skills for the other.
 It does not verify automatic loading or test file changes. Review the JSON
 outputs manually. See the [v1.10.0 sample](../tests/results-1.10.0.md).
 
+For repeated file-generation checks, see the
+[v1.10.2 benchmark](../tests/benchmarks-v1.10.2.md). The model returns file
+contents and the harness writes and checks them. Automatic skill loading and
+tool-driven editing need separate evaluation.
+
 ## Run record
 
 | Case | Condition | Host/model | Result and evidence | Checks | Score | Time/usage |

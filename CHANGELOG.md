@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.10.2
+
+- Clarified when to use Quick and when to answer directly.
+- Set a two-attempt limit before changing approach or reporting a gap.
+- Added material specialist use to the delivery summary.
+- Added repository validation on pushes.
+- Added repeated file-generation comparisons for the baseline, v1.10.1, and
+  v1.10.2, with recorded files and checks.
+
 ## 1.10.1
 
 - Added a reproducible text-only comparison of all 20 v1.10.0 scenarios, with

@@ -1,6 +1,6 @@
 # OneShot — AI Task Orchestration Skill
 
-**Current skill version:** 1.10.1
+**Current skill version:** 1.10.2
 
 **Type:** Agent-agnostic orchestration skill
 
@@ -146,6 +146,10 @@ Use the test cases to inspect intent preservation, expertise relevance, jargon h
 
 The [v1.10.0 scenario traces](tests/traces-v1.10.0.md) summarize all 20 scenarios
 in a text-only comparison. They include limitations and links to run evidence.
+
+The [v1.10.2 file benchmark](tests/benchmarks-v1.10.2.md) compares the baseline,
+v1.10.1, and v1.10.2 across repeated file-generation tasks. The harness writes
+the generated files and checks their contents.
 
 Run `python tests/validate.py` from the repository root to check local document links, version consistency, and scenario structure. This checks repository structure, not agent behavior.
 
