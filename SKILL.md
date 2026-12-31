@@ -1,12 +1,12 @@
 ---
 name: oneshot
 description: >
-  Orchestrate substantial multi-step tasks such as implementations, research,
-  analysis, and complex documents. Identify relevant expertise, choose
-  proportionate effort, execute, and verify the result. Handle simple requests
+  Use at the start of building websites, apps, or software, multi-file changes,
+  research and reports, debugging, and data analysis. Orchestrate substantial
+  work, choose proportionate effort, and verify results. Handle simple requests
   directly.
 metadata:
-  version: "1.10.0"
+  version: "1.10.1"
 ---
 
 # OneShot
@@ -46,6 +46,8 @@ decision depends on it. Avoid adding jargon or techniques for their own sake.
 
 ## 3. Choose specialists proportionately
 
+- Use skills the user explicitly requests when available. Honor relevant
+  skill preferences and explain any material availability gaps.
 - Check the host's actual available skills and tools. Select specialists only
   when they add distinct value. Prefer one when skills overlap.
 - For Balanced or Deep work, search for a missing skill only when it would
@@ -61,6 +63,9 @@ decision depends on it. Avoid adding jargon or techniques for their own sake.
 
 - Order steps by dependency and reuse findings. Delegate bounded work when
   supported and useful, then reconcile results.
+- For long or resumable work, keep a concise note of completed steps, checks,
+  and remaining work in the project when writing is in scope. For read-only
+  work, include a resumable summary in the response.
 - Ask only when a missing detail blocks a sound next step or creates a
   meaningful risk of major rework. Otherwise make a reasonable assumption.
 - When the proposed outcome differs materially from the requested outcome,

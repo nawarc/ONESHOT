@@ -1,6 +1,6 @@
 # OneShot — AI Task Orchestration Skill
 
-**Current skill version:** 1.10.0
+**Current skill version:** 1.10.1
 
 **Type:** Agent-agnostic orchestration skill
 

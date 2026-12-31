@@ -1,9 +1,11 @@
 # Changelog
 
-## Unreleased
+## 1.10.1
 
 - Added a reproducible text-only comparison of all 20 v1.10.0 scenarios, with
   observed results and limitations.
+- Clarified activation examples and the handling of requested skills.
+- Added progress notes for long or resumable work.
 
 ## 1.10.0
 
