@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Added a reproducible text-only comparison of all 20 v1.10.0 scenarios, with
+  observed results and limitations.
+
 ## 1.10.0
 
 - Shortened the activation description and core instructions.

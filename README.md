@@ -144,6 +144,9 @@ The repository includes twenty written behavioral scenarios and a scoring rubric
 
 Use the test cases to inspect intent preservation, expertise relevance, jargon handling, activation, specialist honesty, planning, verification, and delivery. The [evaluation protocol](docs/evaluation-protocol.md) explains how to compare runs with and without OneShot and record evidence.
 
+The [v1.10.0 scenario traces](tests/traces-v1.10.0.md) summarize all 20 scenarios
+in a text-only comparison. They include limitations and links to run evidence.
+
 Run `python tests/validate.py` from the repository root to check local document links, version consistency, and scenario structure. This checks repository structure, not agent behavior.
 
 ## Repository structure
@@ -165,6 +168,10 @@ ONESHOT/
 │   └── quality-gates.md
 └── tests/
     ├── compare-text.py
+    ├── trace-scenarios.py
+    ├── check-trace-examples.py
+    ├── trace-runs-v1.10.0.jsonl
+    ├── traces-v1.10.0.md
     ├── results-1.10.0.md
     ├── test-cases.md
     └── validate.py
